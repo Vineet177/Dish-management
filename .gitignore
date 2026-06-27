@@ -1,0 +1,36 @@
+# .gitignore for Full-Stack Application
+
+# Backend
+server/node_modules/
+
+server/dishes.db
+server/.env
+server/.env.local
+
+# Frontend
+client/node_modules/
+
+client/build/
+client/.env
+client/.env.local
+client/.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime
+dist/
+coverage/
+.cache/
